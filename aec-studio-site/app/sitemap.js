@@ -1,0 +1,2 @@
+import {SERVICES,CASES} from './data';
+export default function sitemap(){const base='https://your-domain.com';const paths=['','/studio','/services','/industries','/work','/process','/case-studies','/faq','/contact','/privacy-policy','/terms',...SERVICES.map(s=>`/services/${s.slug}`),...CASES.map(c=>`/case-studies/${c.slug}`)];return paths.map(path=>({url:`${base}${path}`,lastModified:new Date()}))}
